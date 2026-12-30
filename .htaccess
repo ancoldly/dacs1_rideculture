@@ -1,0 +1,4 @@
+# Do not serve .env files
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>

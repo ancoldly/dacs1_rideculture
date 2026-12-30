@@ -48,7 +48,7 @@ You need PHP with the `mysqli` extension and MySQL. XAMPP provides both.
    );
    ```
 
-3. Set your MySQL credentials in `connectDB/connect.php`.
+3. Copy `.env.example` to `.env` and set your MySQL credentials.
 
 4. Start a server from the project root, because some pages use root-relative paths:
 
